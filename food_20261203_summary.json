@@ -1,0 +1,591 @@
+{
+  "date": "2026-12-03",
+  "category": "food",
+  "article_count": 32,
+  "source_count": 3,
+  "matched_count": 27,
+  "top_entities": [
+    {
+      "name": "FoodGeneral",
+      "count": 40
+    },
+    {
+      "name": "SafetyIssue",
+      "count": 31
+    },
+    {
+      "name": "FoodType",
+      "count": 15
+    },
+    {
+      "name": "Regulation",
+      "count": 1
+    },
+    {
+      "name": "Brand",
+      "count": 1
+    }
+  ],
+  "sources": {
+    "Food Dive": 7,
+    "Food Safety News": 24,
+    "식품안전나라 행정처분": 1
+  },
+  "generated_at": "2026-12-03T01:20:51.071972+00:00",
+  "articles": [
+    {
+      "event_model_payload": {
+        "source_name": "Food Dive",
+        "headline": "Kroger brings Red Bull back",
+        "source_url": "https://www.fooddive.com/news/kroger-red-bull-back/876125/",
+        "published_at": "2026-12-02T15:10:00+00:00",
+        "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/sj4wT6fx5Ur37PwbvRCU9FVuvl_CvxuXDgui7nl72sQ/g:nowe:0:180/c:2500:1412/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTU4MzQxNjYxLmpwZw==.webp\" /></div></figure><p>The grocer has resumed selling the popular energy drink after keeping it off its shelves since the summer.</p>"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Safety News",
+        "headline": "Apricot kernel warning issued after man dies",
+        "source_url": "https://www.foodsafetynews.com/2026/12/apricot-kernel-warning-issued-after-man-dies/",
+        "published_at": "2026-12-02T05:05:00+00:00",
+        "summary": "There was no warning on the label of the apricot kernels, or on the site where the man purchased the product, that there is a risk of cyanide poisoning if they are taken above the recommended dosage."
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Safety News",
+        "headline": "Scientific breakthrough could result in inexpensive Salmonella vaccine for chickens",
+        "source_url": "https://www.foodsafetynews.com/2026/12/scientific-breakthrough-could-result-in-inexpensive-salmonella-vaccine-for-chickens/",
+        "published_at": "2026-12-02T05:04:00+00:00",
+        "summary": "<p>Poultry science researchers in Arkansas have developed a way to improve the effectiveness of animal vaccines against salmonella.</p><p>The scientific breakthrough could help reduce the incidence of salmonella contamination entering the food supply.</p><p>The Centers for Disease Control and Prevention estimates that Salmonella causes more foodborne illnesses than any other</p>"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Safety News",
+        "headline": "Australia sees rise in foodborne infections and 265 outbreaks",
+        "source_url": "https://www.foodsafetynews.com/2026/12/australia-sees-rise-in-foodborne-infections-and-265-outbreaks/",
+        "published_at": "2026-12-02T05:03:00+00:00",
+        "summary": "<p>Australia has reported a year-on-year increase in reports of 12 diseases that may be transmitted by food.</p><p>There were 48,030 reports in 2020; 51,294 in 2021; and 55,284 in 2022. Reports of foodborne disease over the period were impacted by the response to the coronavirus</p>"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Safety News",
+        "headline": "WHO picks Australian lab to help with pathogen surveillance",
+        "source_url": "https://www.foodsafetynews.com/2026/12/who-picks-australian-lab-to-help-with-pathogen-surveillance/",
+        "published_at": "2026-12-02T05:01:00+00:00",
+        "summary": "<p>The World Health Organization (WHO) has enlisted the help of an Australian lab to tackle foodborne infections.</p><p>The University of Melbourne’s Microbiological Diagnostic Unit Public Health Laboratory (MDU PHL) at the Doherty Institute has been named as a WHO Collaborating Centre for Foodborne Disease Surveillance and Genomics.</p>"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Safety News",
+        "headline": "Granola recalled because of undeclared peanuts",
+        "source_url": "https://www.foodsafetynews.com/2026/12/granola-recalled-because-of-undeclared-peanuts/",
+        "published_at": "2026-12-02T04:35:33+00:00",
+        "summary": "<p>Following a consumer complaint of an allergic reaction, KIND is recalling its Oats & Honey with Toasted Coconut Granola because it may contain undeclared peanuts. </p><p>Individuals with an allergy or severe sensitivity to peanuts are at risk of experiencing serious or life‑threatening allergic reactions if they consume</p>"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Dive",
+        "headline": "Coca-Cola hires pharma vet for CFO",
+        "source_url": "https://www.fooddive.com/news/cocacola-grants-new-cfo-10m-stock-cash-awards-beverage-capex/875973/",
+        "published_at": "2026-12-01T15:01:00+00:00",
+        "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/us63QqDZuw9Ajh-l62cvSuYqbtmLajmQ4hpZly88CKw/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMzAwNTcyODAzLmpwZ19yZXNpemUuanBn.webp\" /></div></figure><p>The beverage giant is breaking from its typical practice of appointing insiders, analysts noted.</p>"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Dive",
+        "headline": "General Mills brings Cinnamon Toast Crunch to the snack aisle",
+        "source_url": "https://www.fooddive.com/news/cinnamon-toast-crunch-snack-cereal-general-mills/875900/",
+        "published_at": "2026-12-01T14:00:00+00:00",
+        "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/gD3Ue50GIHVV1m6eEZ9wBateV1tiqQbeZSiHgIh_-5w/g:nowe:42:381/c:2911:1645/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9DaW5uYW1vbl9Ub2FzdF9DcnVuY2hfQmlnX1NxYXVyZXNfSEVST18xLWZvdG9yLTIwMjYxMTMwMTQ1MzMxLmpwZw==.webp\" /></div></figure><p>The Big Squares, which are three times the size of the original, come in a resealable pouch for on-the-go consumers.</p>"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Dive",
+        "headline": "Ferrero’s Blue Bunny overhauls ingredients list in 10 most popular flavors",
+        "source_url": "https://www.fooddive.com/news/ferrero-reformulation-ingredients-make-america-healthy-again/875888/",
+        "published_at": "2026-12-01T14:00:00+00:00",
+        "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/ATO3f9lsJynD4Adr0HtNBk7-mhudczEcKon5F7Ujna4/g:nowe:643:853/c:1801:1017/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9BMDAzX0MwMDNfMTEwOTNRX0xVVF9Qb3J0Zm9saW9fMS1mb3Rvci0yMDI2MTEzMDE3Mzk0Mi5qcGc=.webp\" /></div></figure><p>The ice cream brand’s new recipes reduced their ingredient lists from 20 to seven, with natural colors and flavors and no high-fructose corn syrup.</p>"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Safety News",
+        "headline": "A response to Bill Marler’s Project 2027: FDA cannot inspect its way to a safe global food supply",
+        "source_url": "https://www.foodsafetynews.com/2026/12/a-response-to-bill-marlers-project-2027-fda-cannot-inspect-its-way-to-a-safe-global-food-supply/",
+        "published_at": "2026-12-01T05:06:00+00:00",
+        "summary": "Title: A response to Bill Marler’s Project 2027: FDA cannot inspect its way to a safe global food supply\n\nURL Source: https://www.foodsafetynews.com/2026/12/a-response-to-bill-marlers-project-2027-fda-cannot-inspect-its-way-to-a-safe-global-food-supply/\n\nPublished Time: 2026-12-01T05:06:00.000Z\n\nMarkdown Content:\n## Subscribe to Food Safety News\n\nGet the free version of our newsletter. No spam ever, unsubscribe anytime.\n\n**By Brett Koonse**\n\nBill Marler’s November 2026 working paper,[_Project 2027: A Working Agenda for American Food_,](https://www.marlerblog.com/files/2026/11/Project_2027_Working_Paper_v22_11_26_26_Clean_Dates_Aligned.pdf?ref=foodsafetynews.com) makes an important case for stronger food safety prevention, transparency, and enforcement.\n\nIn Item 20, “Imported food, which this paper has been avoiding,” Marler rightly challenges the U.S. Food and Drug Administration to account for its foreign facility inspections, Foreign Supplier Verification Programs (FSVP) enforcement, and import alert decisions. Item 33 proposes minimum inspection frequencies for facilities handling commodities repeatedly associated with foodborne illness outbreaks, including foreign facilities.\n\nThese proposals deserve serious consideration. But they raise a fundamental question:Can FDA protect American consumers by attempting to inspect an ever-expanding global food supply one facility at a time?\n\nMy answer is no.\n\nMarler is right that FDA must be accountable and that inspections are essential. However, the United States imports food on a scale that makes an inspection-centered approach inherently incomplete.\n\nThe FDA needs a broader international strategy built around capable foreign regulatory authorities, shared intelligence, prevention at the source, and independent verification.\n\nThe principle is straightforward:Trust—but verify.\n\n**Where I agree with Marler — and where I would go further**  \nMarler’s call for greater transparency about foreign inspection totals, FSVP enforc"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Safety News",
+        "headline": "Irish authorities report E. coli outbreak at nursery school",
+        "source_url": "https://www.foodsafetynews.com/2026/12/irish-authorities-report-e-coli-outbreak-at-nursery-school/",
+        "published_at": "2026-12-01T05:05:00+00:00",
+        "summary": "<p>Health officials in Northern Ireland are investigating E. coli cases associated with a nursery.</p><p>The Public Health Agency (PHA) said it was managing the Shiga toxin-producing E. coli (STEC) outbreak but did not say how many people are sick or what type of E. coli is involved.</p><p>The incident</p>"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Safety News",
+        "headline": "New CDC research shows almost 1 million illnesses a year come from animal contact",
+        "source_url": "https://www.foodsafetynews.com/2026/12/new-research-shows-almost-1-million-illnesses-a-year-come-from-animal-contact/",
+        "published_at": "2026-12-01T05:04:00+00:00",
+        "summary": "<p>A new study in CDC’s journal Emerging Infectious Diseases, <a href=\"https://wwwnc.cdc.gov/eid/article/32/12/26-0787_article?ref=foodsafetynews.com\">Estimated Illness Linked to Animal Contact for 7 Pathogens, United States, 2019</a>, updates the government’s estimate of how many Americans get sick from touching animals or the places they live — such as petting zoos. </p>"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Safety News",
+        "headline": "Listeria, cereulide and E. coli incidents detailed at EU event",
+        "source_url": "https://www.foodsafetynews.com/2026/12/listeria-cereulide-and-e-coli-incidents-detailed-at-eu-event/",
+        "published_at": "2026-12-01T05:03:00+00:00",
+        "summary": "<p>Listeria in England, E. coli in Germany and Belgium’s approach to a cereulide incident have been highlighted at an infectious disease conference.</p><p>Details came from posters and presentations at ESCAIDE, an event held annually by the European Centre for Disease Prevention and Control (ECDC).</p><p>In June 2026, two</p>"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Safety News",
+        "headline": "UK report reveals enforcement and control trends",
+        "source_url": "https://www.foodsafetynews.com/2026/12/uk-report-reveals-enforcement-and-control-trends/",
+        "published_at": "2026-12-01T05:01:00+00:00",
+        "summary": "<p>False meat content declarations in sandwiches and non-compliant Dubai chocolate are examples of incidents UK authorities had to deal with this past year, according to a recently released report.</p><p>Information comes from the 2025 <a href=\"https://assets.publishing.service.gov.uk/media/6af49ddc8041fe64414e5524/MANCP-annual-report-2025.pdf?ref=foodsafetynews.com\" rel=\"noreferrer\">report on official controls</a> in Great Britain. England saw a 4.5 percent decrease in</p>"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Safety News",
+        "headline": "Kennedy appoints Sara Brenner to temporarily lead FDA",
+        "source_url": "https://www.foodsafetynews.com/2026/12/kennedy-appoints-sara-brenner-to-temporarily-lead-fda/",
+        "published_at": "2026-12-01T03:33:06+00:00",
+        "summary": "Brenner is a preventive medicine ‌and public health physician."
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "식품안전나라 행정처분",
+        "headline": "2025. 4. 29. 수입신고를 하지 아니한 위생용품(제품명: 사각면봉, 유형: 성인용 면봉, 제조국: 중국) 10BOX(14kg)를 국내로 수입(용도: 견본)하면서 위생용품의 수입신고를 하지 않고 수입한 사실이 있음",
+        "source_url": "https://www.foodsafetykorea.go.kr/portal/administMeasureDetail.do?seq=4752937",
+        "published_at": "2026-12-01T00:00:00+00:00",
+        "summary": "2025. 4. 29. 수입신고를 하지 아니한 위생용품(제품명: 사각면봉, 유형: 성인용 면봉, 제조국: 중국) 10BOX(14kg)를 국내로 수입(용도: 견본)하면서 위생용품의 수입신고를 하지 않고 수입한 사실이 있음"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Dive",
+        "headline": "Why Sazerac built a whiskey brand amid an M&A blitz",
+        "source_url": "https://www.fooddive.com/news/sazerac-aj-bond-tennessee-whiskey-alissa-henley/833836/",
+        "published_at": "2026-11-30T14:53:00+00:00",
+        "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/4Xnj7fpmyrav9fEi5nw_u-tKG3MAZBqiRCUpDxuKwAg/g:nowe:0:254/c:2500:1412/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9QaG90b19NYXlfMTdfMjAyNl81XzM0XzAxX1BNLmpwZw==.webp\" /></div></figure><p>The Buffalo Trace owner, which has been acquiring a string of ready-to-drink cocktails, is betting its homegrown AJ Bond can overcome challenges within the spirit segment.</p>"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Dive",
+        "headline": "There’s a playbook to win on the agentic shelf. Most CPG brands aren’t following it.",
+        "source_url": "https://www.fooddive.com/spons/theres-a-playbook-to-win-on-the-agentic-shelf-most-cpg-brands-arent-foll/873831/",
+        "published_at": "2026-11-30T10:00:00+00:00",
+        "summary": "<p>Shoppers are asking AI, not browsing aisles. Jessie Wright reveals how CPG brands can win.</p>"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Dive",
+        "headline": "The chicken innovation challenge: what it really takes to win in today’s market",
+        "source_url": "https://www.fooddive.com/spons/the-chicken-innovation-challenge-what-it-really-takes-to-win-in-todays-ma/875577/",
+        "published_at": "2026-11-30T10:00:00+00:00",
+        "summary": "<p>Chicken innovation is booming. Here's what manufacturers need to know to compete.</p>"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Safety News",
+        "headline": "Publisher's Platform: Somebody has to write the bill",
+        "source_url": "https://www.foodsafetynews.com/2026/11/publishers-platform-somebody-has-to-write-the-bill/",
+        "published_at": "2026-11-30T05:06:00+00:00",
+        "summary": "Title: Publisher's Platform: Somebody has to write the bill\n\nURL Source: https://www.foodsafetynews.com/2026/11/publishers-platform-somebody-has-to-write-the-bill/\n\nPublished Time: 2026-11-30T05:06:00.000Z\n\nMarkdown Content:\n## Subscribe to Food Safety News\n\nGet the free version of our newsletter. No spam ever, unsubscribe anytime.\n\nIn my last column on **Food Safety News** I tipped my pen to[Jack Guzewich’s case for a National Food Safety Board](https://www.foodsafetynews.com/2026/11/publishers-platform-a-tip-of-the-pen-to-jack-guzewich-the-case-for-a-national-food-safety-board-and-what-i-would-add-to-it/), an independent body modeled on the National Transportation Safety Board that would investigate foodborne illness outbreaks and say publicly why they happened. I ended that column by writing that somebody has to write the bill. I took my own advice. There are now two discussion drafts of the National Food Safety Board Act of 2027, a Senate version and a House version, nearly identical. This column explains why the idea needs legislation and what the drafts say.\n\n**Why this takes an act of Congress**  \nThe agencies cannot build this board themselves, for three reasons.\n\n**Independence.**The agencies that write the rules, inspect the plants and accept the corrective actions are the same agencies that investigate the outbreak. Their own conduct may be part of the story. An office inside one of them, or an agreement among them, still answers to the people being examined. Only a statute can create a body that answers to none of them.\n\n**Power.**An outbreak leaves no wreckage. The food is eaten or thrown away, and the records sit in private hands, some of them abroad. A board built for cold trails needs subpoenas, sworn testimony, sampling and a way onto the land. No agency can hand those powers to a new body. Congress can.\n\n**Follow-through.**In August 2013, after more than 600 people in 25 states were sickened with cyclosporiasis, FDA investigators spent eight days a"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Safety News",
+        "headline": "UK authorities warn of Egyptian E. coli risk",
+        "source_url": "https://www.foodsafetynews.com/2026/11/uk-authorities-warn-of-egyptian-e-coli-risk/",
+        "published_at": "2026-11-30T05:05:00+00:00",
+        "summary": "Title: UK authorities warn of Egyptian E. coli risk\n\nURL Source: https://www.foodsafetynews.com/2026/11/uk-authorities-warn-of-egyptian-e-coli-risk/\n\nPublished Time: 2026-11-30T05:05:00.000Z\n\nMarkdown Content:\nSix people have developed HUS and one person died\n\n![Image 1: UK authorities warn of Egyptian E. coli risk](https://storage.ghost.io/c/43/4e/434e508a-5e2f-4102-a53d-00bca10bb4bf/content/images/size/w30/2026/11/e--coli-pathogen-germ-bacteria-STEC.png)\n\nPublished:November 30, 2026, 12:05 am\n\nLast updated:November 30, 2026, 12:04 am\n\nMore than 70 people have fallen sick with E. coli infections so far this year in England and one person has died after going to Egypt.\n\nThe UK Health Security Agency (UKHSA) is investigating the reported cases of Shiga toxin-producing E. coli(STEC) and hemolytic uremic syndrome (HUS) in residents of England following travel to Egypt.\n\n[![Image 2](https://assets.context.ly/thumbnails/food_safety_newsghostio/29326229/600x315.png)](https://www.foodsafetynews.com/2023/08/rare-e-coli-type-behind-deadly-uk-outbreak-2-dozen-sick/ \"Rare E. coli type behind deadly UK outbreak;  2 dozen sick\")\n\n[![Image 3](https://assets.context.ly/thumbnails/food_safety_newsghostio/29327953/600x315.png)](https://www.foodsafetynews.com/2022/09/nearly-200-sick-in-uk-e-coli-o157-outbreak/ \"Nearly 200 sick in UK E. coli O157 outbreak\")\n\n[![Image 4](https://assets.context.ly/thumbnails/food_safety_newsghostio/29324944/600x315.png)](https://www.foodsafetynews.com/2024/06/more-than-100-sick-in-uk-e-coli-outbreak/ \"More than 100 sick in UK E. coli outbreak\")\n\n[![Image 5](https://assets.context.ly/thumbnails/food_safety_newsghostio/31482490/600x315.png)](https://www.foodsafetynews.com/2022/12/more-than-250-ill-in-uk-e-coli-outbreak-linked-to-salad/ \"More than 250 ill in UK E. coli outbreak linked to salad\")\n\n[![Image 6](https://assets.context.ly/thumbnails/food_safety_newsghostio/31482479/600x315.png)](https://www.foodsafetynews.com/2023/07/germany-sounds-e-coli-and-h"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Safety News",
+        "headline": "FDA cites 10 food importers for failures to verify foreign suppliers",
+        "source_url": "https://www.foodsafetynews.com/2026/11/fda-cites-10-food-importers-for-failures-to-verify-foreign-suppliers/",
+        "published_at": "2026-11-30T05:03:00+00:00",
+        "summary": "<p><em>As part of its enforcement activities, the Food and Drug Administration sends warning letters to entities under its jurisdiction. Some letters are not posted for public view until weeks or months after they are sent. Business owners have 15 days to respond to FDA warning letters. Warning letters often are</em></p>"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Safety News",
+        "headline": "German testing finds Listeria more often in salmon than trout",
+        "source_url": "https://www.foodsafetynews.com/2026/11/german-testing-finds-listeria-more-often-in-salmon-than-trout/",
+        "published_at": "2026-11-30T05:02:00+00:00",
+        "summary": "<p>Listeria is far more likely to be found in cold-smoked salmon than hot-smoked trout fillets, according to testing in Germany.</p><p>Hot-smoked, pre-packaged, ready-to-eat skinless trout fillets sold in retail outlets were sampled in 2025 for Listeria monocytogenes<em> </em>at the end of their use-by</p>"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Safety News",
+        "headline": "FDA increases enforcement on imports because of Salmonella, pesticides, illegal colors",
+        "source_url": "https://www.foodsafetynews.com/2026/11/fda-increases-enforcement-on-imports-because-of-salmonella-pesticides-illegal-colors/",
+        "published_at": "2026-11-30T05:01:00+00:00",
+        "summary": "<p>The Food and Drug Administration uses import alerts to enforce U.S. food safety regulations for food from foreign countries. The agency updates and modifies the alerts as needed.</p><p>Recent modifications to FDA’s import alerts, as posted by the agency, are listed below.</p><p><a href=\"https://content.govdelivery.com/attachments/USFDA/2026/11/23/file_attachments/3867924/Import%20Alerts%20Modified%20in%20the%20past%207%20days%202026-11-23.pdf?ref=foodsafetynews.com\"><u>Click here</u></a> to go to</p>"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Safety News",
+        "headline": "Publisher's Platform: A Tip of the Pen to Jack Guzewich: The Case for a National Food Safety Board, and What I Would Add to It",
+        "source_url": "https://www.foodsafetynews.com/2026/11/publishers-platform-a-tip-of-the-pen-to-jack-guzewich-the-case-for-a-national-food-safety-board-and-what-i-would-add-to-it/",
+        "published_at": "2026-11-28T16:02:44+00:00",
+        "summary": "Thank you, Jack. I have said for more than twenty years that I would like someone to put me out of business. A board that makes one outbreak teach us how to prevent the next would be a good start."
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Safety News",
+        "headline": "More than a dozen hospitalized after medical center luncheon",
+        "source_url": "https://www.foodsafetynews.com/2026/11/more-than-a-dozen-hospitalized-after-medical-center-luncheon/",
+        "published_at": "2026-11-28T05:31:56+00:00",
+        "summary": "<p>Fifteen people have been hospitalized after eating catered food at a medical center’s staff luncheon in Florida.</p><p>Miami-Dade Fire Rescue teams were dispatched to the Leon Medical Centers headquarters on in response to multiple reports of food poisoning, according to <em>The Hill</em>.</p><p>Following the initial call to</p>"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Safety News",
+        "headline": "WHO urges countries to act on illness estimates",
+        "source_url": "https://www.foodsafetynews.com/2026/11/who-urges-countries-to-act-on-illness-estimates/",
+        "published_at": "2026-11-27T05:04:00+00:00",
+        "summary": "Incidence in children younger than 5 was 2.7 times higher than in people aged 5 or older."
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Safety News",
+        "headline": "FDA withholds key information in outbreak investigation reports",
+        "source_url": "https://www.foodsafetynews.com/2026/11/fda-withholds-key-information-in-outbreak-investigation-reports/",
+        "published_at": "2026-11-26T05:06:00+00:00",
+        "summary": "Only one of four reports names the companies involved."
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Safety News",
+        "headline": "Leftovers can be dangerous; prolong the feast safely",
+        "source_url": "https://www.foodsafetynews.com/2026/11/leftovers-can-be-dangerous-prolong-the-feast-safely/",
+        "published_at": "2026-11-26T05:04:00+00:00",
+        "summary": "<p>Thanksgiving is a time for family, friends and feasting. Once the holiday meal ends, the spotlight turns to enjoying the leftovers in the days ahead. To keep those leftovers safe to eat, the U.S. Department of Agriculture provides essential food safety tips.</p><p><strong>How to handle leftovers safely</strong><br />The cardinal</p>"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Safety News",
+        "headline": "Opson results reveal horse meat, honey, and olive oil fraud",
+        "source_url": "https://www.foodsafetynews.com/2026/11/opson-results-reveal-horse-meat-honey-and-olive-oil-fraud/",
+        "published_at": "2026-11-26T05:03:00+00:00",
+        "summary": "<p>Thousands of liters of adulterated beverages and counterfeit food products have been taken off the market as part of an annual drive tackling food fraud.</p><p>Operation Opson XV, coordinated by Europol, led to the seizure of more than 526,000 counterfeit items, 227,800 liters of adulterated beverages, and almost</p>"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Safety News",
+        "headline": "Halal assurance and food safety must meet on the processing line",
+        "source_url": "https://www.foodsafetynews.com/2026/11/halal-assurance-and-food-safety-must-meet-on-the-processing-line/",
+        "published_at": "2026-11-26T05:02:00+00:00",
+        "summary": "– OPINION –"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Safety News",
+        "headline": "UKHSA reviews antimicrobial resistance of Listeria",
+        "source_url": "https://www.foodsafetynews.com/2026/11/ukhsa-reviews-antimicrobial-resistance-of-listeria/",
+        "published_at": "2026-11-26T05:01:00+00:00",
+        "summary": "<p>An analysis has revealed a varied picture when it comes to antimicrobial resistance (AMR) rates in Listeria from the food chain.</p><p>The literature review, requested by the Food Standards Agency (FSA), focused on antimicrobial resistance in Listeria isolated from food and animal sources.</p><!--members-only--><p>It included 80 publications between January 2020</p>"
+      }
+    }
+  ],
+  "ontology": {
+    "repo": "FoodRadar",
+    "category": "food",
+    "ontology_version": "0.1.0",
+    "event_model_ids": [
+      "food.complaint_signal",
+      "food.editorial_coverage",
+      "food.enforcement_action",
+      "food.official_notice",
+      "food.recall_status_change"
+    ],
+    "event_model_mappings": {
+      "recall_status_change": "food.recall_status_change",
+      "enforcement_action": "food.enforcement_action",
+      "complaint_signal": "food.complaint_signal",
+      "official_notice": "food.official_notice",
+      "editorial_coverage": "food.editorial_coverage"
+    },
+    "entity_type_hints": [
+      "food.food_type",
+      "food.brand",
+      "food.product",
+      "food.manufacturer",
+      "food.safety_issue",
+      "food.regulation"
+    ],
+    "source_role_ids": [
+      "community_signal",
+      "context_only",
+      "official_context",
+      "primary_evidence"
+    ],
+    "source_role_mappings": {
+      "식품안전나라 회수판매중지": "primary_evidence",
+      "식품안전나라 행정처분": "primary_evidence",
+      "식약처 보도자료": "official_context",
+      "식품안전 국내뉴스": "context_only",
+      "식품안전 해외뉴스": "context_only",
+      "Food Safety News": "context_only",
+      "Food Dive": "context_only",
+      "r/foodsafety": "community_signal",
+      "r/Cooking": "community_signal",
+      "r/nutrition": "community_signal",
+      "r/KoreanFood": "community_signal",
+      "r/ProductRecalls": "community_signal"
+    },
+    "evidence_policy_ids": [
+      "food.official_source_required_for_recall",
+      "food.community_signal_auxiliary_only",
+      "food.traceable_url_required"
+    ]
+  },
+  "quality_summary": {
+    "total_sources": 12,
+    "tracked_sources": 3,
+    "fresh_sources": 0,
+    "quiet_window_sources": 0,
+    "stale_sources": 1,
+    "missing_sources": 2,
+    "unknown_event_date_sources": 0,
+    "not_tracked_sources": 8,
+    "catalog_only_sources": 0,
+    "skipped_disabled_sources": 1,
+    "collection_error_count": 8,
+    "alias_candidate_count": 0,
+    "text_length_outlier_count": 0,
+    "title_length_outlier_count": 0,
+    "summary_length_outlier_count": 0,
+    "mapped_alias_candidate_count": 0,
+    "unmapped_alias_candidate_count": 0,
+    "product_alias_candidate_count": 0,
+    "brand_alias_candidate_count": 0,
+    "manufacturer_alias_candidate_count": 0,
+    "match_coverage_article_count": 32,
+    "match_coverage_matched_count": 27,
+    "match_coverage_unmatched_count": 5,
+    "match_coverage_rate": 84.4,
+    "match_coverage_review_item_count": 5,
+    "fresh_food_events": 0,
+    "stale_food_events": 1,
+    "undated_food_events": 0,
+    "unique_food_event_key_count": 1,
+    "recall_events_with_notice_date_count": 0,
+    "recall_events_with_status_count": 0,
+    "event_alias_trace_count": 0,
+    "complaint_auxiliary_only_events": 0,
+    "official_evidence_events": 1,
+    "recall_status_change_events": 0,
+    "enforcement_action_events": 1,
+    "complaint_signal_events": 0
+  },
+  "warnings": [
+    "collection errors detected: 8",
+    "freshness gaps detected: stale=1, missing=2"
+  ],
+  "quality_flagged_sources": [
+    {
+      "source": "식품안전나라 회수판매중지",
+      "source_type": "rss",
+      "enabled": true,
+      "tracked": true,
+      "event_model": "recall_status_change",
+      "freshness_sla_days": 3,
+      "quiet_window_days": 5,
+      "status": "missing",
+      "article_count": 0,
+      "latest_event_at": null,
+      "latest_collected_at": null,
+      "age_days": null,
+      "latest_title": "",
+      "latest_url": "",
+      "latest_food_event_key": "",
+      "latest_notice_date": "",
+      "latest_recall_status": "",
+      "latest_release_date": "",
+      "latest_sanction_start_date": "",
+      "latest_sanction_end_date": "",
+      "latest_sanction_type": "",
+      "latest_product_name_raw": "",
+      "latest_manufacturer_name_raw": "",
+      "latest_alias_traces": [],
+      "verification_role": "",
+      "merge_policy": "",
+      "skip_reason": "",
+      "reenable_gate": "",
+      "errors": [
+        "식품안전나라 회수판매중지: Source disabled (crawl health threshold reached)"
+      ]
+    },
+    {
+      "source": "식품안전나라 행정처분",
+      "source_type": "rss",
+      "enabled": true,
+      "tracked": true,
+      "event_model": "enforcement_action",
+      "freshness_sla_days": 2,
+      "quiet_window_days": null,
+      "status": "stale",
+      "article_count": 1,
+      "latest_event_at": "2026-12-01T00:00:00+00:00",
+      "latest_collected_at": "2026-12-03T01:20:50.725501+00:00",
+      "age_days": 2.06,
+      "latest_title": "2025. 4. 29. 수입신고를 하지 아니한 위생용품(제품명: 사각면봉, 유형: 성인용 면봉, 제조국: 중국) 10BOX(14kg)를 국내로 수입(용도: 견본)하면서 위생용품의 수입신고를 하지 않고 수입한 사실이 있음",
+      "latest_url": "https://www.foodsafetykorea.go.kr/portal/administMeasureDetail.do?seq=4752937",
+      "latest_food_event_key": "enforcement-action:kr:식품안전나라-행정처분:2025-04-29:위생:https-www-foodsafetykorea-go-kr-portal-administmeasuredetail-do-seq-4752937",
+      "latest_notice_date": "",
+      "latest_recall_status": "",
+      "latest_release_date": "",
+      "latest_sanction_start_date": "2025-04-29",
+      "latest_sanction_end_date": "",
+      "latest_sanction_type": "enforcement_action",
+      "latest_product_name_raw": "",
+      "latest_manufacturer_name_raw": "",
+      "latest_alias_traces": [],
+      "verification_role": "",
+      "merge_policy": "",
+      "skip_reason": "",
+      "reenable_gate": "",
+      "errors": []
+    },
+    {
+      "source": "r/foodsafety",
+      "source_type": "reddit",
+      "enabled": true,
+      "tracked": true,
+      "event_model": "complaint_signal",
+      "freshness_sla_days": 3,
+      "quiet_window_days": null,
+      "status": "missing",
+      "article_count": 0,
+      "latest_event_at": null,
+      "latest_collected_at": null,
+      "age_days": null,
+      "latest_title": "",
+      "latest_url": "",
+      "latest_food_event_key": "",
+      "latest_notice_date": "",
+      "latest_recall_status": "",
+      "latest_release_date": "",
+      "latest_sanction_start_date": "",
+      "latest_sanction_end_date": "",
+      "latest_sanction_type": "",
+      "latest_product_name_raw": "",
+      "latest_manufacturer_name_raw": "",
+      "latest_alias_traces": [],
+      "verification_role": "auxiliary_complaint_signal",
+      "merge_policy": "do_not_merge_with_official_notice",
+      "skip_reason": "",
+      "reenable_gate": "",
+      "errors": [
+        "r/foodsafety: Source disabled (crawl health threshold reached)"
+      ]
+    }
+  ],
+  "quality_match_coverage_review_items": [
+    {
+      "reason": "market_or_editorial_unclassified",
+      "priority": "medium",
+      "source": "Food Dive",
+      "source_type": "rss",
+      "trust_tier": "T3_professional",
+      "event_model": "editorial_coverage",
+      "title": "There’s a playbook to win on the agentic shelf. Most CPG brands aren’t following it.",
+      "url": "https://www.fooddive.com/spons/theres-a-playbook-to-win-on-the-agentic-shelf-most-cpg-brands-arent-foll/873831",
+      "published_at": "2026-11-30T10:00:00+00:00",
+      "collected_at": "2026-12-03T01:20:50.725501+00:00",
+      "summary_excerpt": "Shoppers are asking AI, not browsing aisles. Jessie Wright reveals how CPG brands can win.",
+      "recommended_action": "review Product/FoodType/Brand keyword coverage"
+    },
+    {
+      "reason": "market_or_editorial_unclassified",
+      "priority": "medium",
+      "source": "Food Safety News",
+      "source_type": "rss",
+      "trust_tier": "T3_professional",
+      "event_model": "editorial_coverage",
+      "title": "Apricot kernel warning issued after man dies",
+      "url": "https://www.foodsafetynews.com/2026/12/apricot-kernel-warning-issued-after-man-dies",
+      "published_at": "2026-12-02T05:05:00+00:00",
+      "collected_at": "2026-12-03T01:20:50.725501+00:00",
+      "summary_excerpt": "There was no warning on the label of the apricot kernels, or on the site where the man purchased the product, that there is a risk of cyanide poisoning if they are taken above the recommended dosage.",
+      "recommended_action": "review Product/FoodType/Brand keyword coverage"
+    },
+    {
+      "reason": "market_or_editorial_unclassified",
+      "priority": "medium",
+      "source": "Food Safety News",
+      "source_type": "rss",
+      "trust_tier": "T3_professional",
+      "event_model": "editorial_coverage",
+      "title": "New CDC research shows almost 1 million illnesses a year come from animal contact",
+      "url": "https://www.foodsafetynews.com/2026/12/new-research-shows-almost-1-million-illnesses-a-year-come-from-animal-contact",
+      "published_at": "2026-12-01T05:04:00+00:00",
+      "collected_at": "2026-12-03T01:20:50.725501+00:00",
+      "summary_excerpt": "A new study in CDC’s journal Emerging Infectious Diseases, Estimated Illness Linked to Animal Contact for 7 Pathogens, United States, 2019 , updates the government’s estimate of how many Americans get sick from touching animals or the places they live — such a",
+      "recommended_action": "review Product/FoodType/Brand keyword coverage"
+    },
+    {
+      "reason": "market_or_editorial_unclassified",
+      "priority": "medium",
+      "source": "Food Safety News",
+      "source_type": "rss",
+      "trust_tier": "T3_professional",
+      "event_model": "editorial_coverage",
+      "title": "WHO picks Australian lab to help with pathogen surveillance",
+      "url": "https://www.foodsafetynews.com/2026/12/who-picks-australian-lab-to-help-with-pathogen-surveillance",
+      "published_at": "2026-12-02T05:01:00+00:00",
+      "collected_at": "2026-12-03T01:20:50.725501+00:00",
+      "summary_excerpt": "The World Health Organization (WHO) has enlisted the help of an Australian lab to tackle foodborne infections. The University of Melbourne’s Microbiological Diagnostic Unit Public Health Laboratory (MDU PHL) at the Doherty Institute has been named as a WHO Col",
+      "recommended_action": "review Product/FoodType/Brand keyword coverage"
+    },
+    {
+      "reason": "market_or_editorial_unclassified",
+      "priority": "medium",
+      "source": "Food Safety News",
+      "source_type": "rss",
+      "trust_tier": "T3_professional",
+      "event_model": "editorial_coverage",
+      "title": "WHO urges countries to act on illness estimates",
+      "url": "https://www.foodsafetynews.com/2026/11/who-urges-countries-to-act-on-illness-estimates",
+      "published_at": "2026-11-27T05:04:00+00:00",
+      "collected_at": "2026-12-01T20:10:24.014311+00:00",
+      "summary_excerpt": "Incidence in children younger than 5 was 2.7 times higher than in people aged 5 or older.",
+      "recommended_action": "review Product/FoodType/Brand keyword coverage"
+    }
+  ]
+}
