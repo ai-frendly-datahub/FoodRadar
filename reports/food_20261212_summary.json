@@ -1,0 +1,801 @@
+{
+  "date": "2026-12-12",
+  "category": "food",
+  "article_count": 51,
+  "source_count": 3,
+  "matched_count": 47,
+  "top_entities": [
+    {
+      "name": "FoodGeneral",
+      "count": 85
+    },
+    {
+      "name": "SafetyIssue",
+      "count": 52
+    },
+    {
+      "name": "FoodType",
+      "count": 29
+    },
+    {
+      "name": "Brand",
+      "count": 13
+    },
+    {
+      "name": "Regulation",
+      "count": 10
+    },
+    {
+      "name": "BrandCanonical",
+      "count": 2
+    },
+    {
+      "name": "Manufacturer",
+      "count": 2
+    },
+    {
+      "name": "ManufacturerCanonical",
+      "count": 1
+    },
+    {
+      "name": "RecallReason",
+      "count": 1
+    }
+  ],
+  "sources": {
+    "식품안전나라 행정처분": 5,
+    "Food Dive": 18,
+    "Food Safety News": 28
+  },
+  "generated_at": "2026-12-11T18:53:22.989224+00:00",
+  "articles": [
+    {
+      "event_model_payload": {
+        "source_name": "식품안전나라 행정처분",
+        "headline": "2026. 4. 13. 수입검사가 진행 중인 수입식품을 수입신고 수리 전 보세창고에서 반출하여 수입검사가 진행중인 제품을 국내로 반입되도록 한 사실이 있음.",
+        "source_url": "https://www.foodsafetykorea.go.kr/portal/administMeasureDetail.do?seq=4756328",
+        "published_at": "2026-12-12T00:00:00+00:00",
+        "summary": "2026. 4. 13. 수입검사가 진행 중인 수입식품을 수입신고 수리 전 보세창고에서 반출하여 수입검사가 진행중인 제품을 국내로 반입되도록 한 사실이 있음."
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Dive",
+        "headline": "Food and beverage giants undergo wave of restructuring",
+        "source_url": "https://www.fooddive.com/news/food-bev-restructuring-hershey-general-mills/877068/",
+        "published_at": "2026-12-11T15:57:00+00:00",
+        "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/ETVoi8mKdyQF0-pHAdRPIX94VDrUZg5hcxFlUOZq8cE/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTUxMzI0Njk0LmpwZw==.webp\" /></div></figure><p>From Hershey to General Mills, companies are taking more aggressive steps to reorganize their businesses to jumpstart growth and improve profitability.</p>"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Dive",
+        "headline": "Mars inks California solar deal to cut supply chain emissions",
+        "source_url": "https://www.fooddive.com/news/mars-inks-california-solar-deal-to-cut-supply-chain-emissions/876483/",
+        "published_at": "2026-12-11T15:36:00+00:00",
+        "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/6ufF1q3sJGkg17VrW3KT08JGseFcx0mh-QtF9_1HrHo/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy01MTE4MzU0NzguanBn.webp\" /></div></figure><p>The Snickers maker is backing two solar projects through an agreement with renewable energy developer Terra-Gen.</p>"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Dive",
+        "headline": "Leftovers: Dortios Protein adds first new flavor | Sour Patch Kids get crunchy",
+        "source_url": "https://www.fooddive.com/news/doritos-protein-sweet-spicy-chili-sour-patch-kids-crunch-kings-hawaiian-gingerbread/877070/",
+        "published_at": "2026-12-11T15:01:00+00:00",
+        "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/3dNXFH7iTJ9BjagaoT-poqdgDg4xjtYSBIp5GoANdWM/g:nowe:0:292/c:2500:1412/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9hc3NldHNfTVMyMDQ4MTQwXzAwMDAwMV9Eb3JpdG9zUHJvdGVpbl8wMTk4LmpwZw==.webp\" /></div></figure><p>The PepsiCo-owned brand is adding spice to its protein lineup, while Kings Hawaiian give bread rolls a holiday twist.</p>"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Safety News",
+        "headline": "Student meal provider fined after mass poisoning incident",
+        "source_url": "https://www.foodsafetynews.com/2026/12/student-meal-provider-fined-after-mass-poisoning-incident/",
+        "published_at": "2026-12-11T05:05:00+00:00",
+        "summary": "In an attempt to cover their tracks, some UCSA catering staff provided falsified handwritten temperature records to food safety investigators."
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Safety News",
+        "headline": "FDA posts outbreak report, redacts names of companies involved",
+        "source_url": "https://www.foodsafetynews.com/2026/12/fda-posts-outbreak-report-redacts-names-of-companies-involved/",
+        "published_at": "2026-12-11T05:03:00+00:00",
+        "summary": "<p>The FDA posted a link to an outbreak report a day after it said the link was live. The report covers an outbreak traced to sprouts but the names of key companies have been redacted.</p><p>The Executive Summary for the alfalfa sprout outbreak is a <a href=\"https://www.fda.gov/media/197257/download?attachment&ref=foodsafetynews.com\"><u>one-page abstract</u></a>. </p>"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Safety News",
+        "headline": "EU reports rise in Campylobacter and E. coli infections",
+        "source_url": "https://www.foodsafetynews.com/2026/12/eu-reports-rise-in-campylobacter-and-e-coli-infections/",
+        "published_at": "2026-12-11T05:01:00+00:00",
+        "summary": "Salmonella cases declined while Listeria reports stayed around the same level"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "식품안전나라 행정처분",
+        "headline": "건강기능식품이 아닌 것을 건강기능식품으로 인식할 우려가 있는 표시 또는 광고",
+        "source_url": "https://www.foodsafetykorea.go.kr/portal/administMeasureDetail.do?seq=4751217",
+        "published_at": "2026-12-11T00:00:00+00:00",
+        "summary": "건강기능식품이 아닌 것을 건강기능식품으로 인식할 우려가 있는 표시 또는 광고"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Dive",
+        "headline": "Protein-maxxing for kids? How functional ingredients are changing children’s food",
+        "source_url": "https://www.fooddive.com/news/functional-ingredients-kids-food-protein-probiotics/876988/",
+        "published_at": "2026-12-10T18:11:00+00:00",
+        "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/g8gqs9_S-oUI_nbjp3w6rh4nzSl8L_CtBBJTjUZ1E3I/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNDg3NDYyMzQwLmpwZw==.webp\" /></div></figure><p>As parents seek healthier products, brands have launched better-for-you meal pouches and juice boxes. But appealing to kids’ finicky palates is a struggle. </p>"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Dive",
+        "headline": "Mars, Danone partner on regenerative dairy for ice cream and yogurt",
+        "source_url": "https://www.fooddive.com/news/danone-mars-regenerative-agriculture-partnership/876952/",
+        "published_at": "2026-12-10T15:07:00+00:00",
+        "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/hCd5R-3Vgs94A5Hi8cYuLCITC2k9QE1O5-llbQz-nms/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9hc3NldHNfTVMyMDQ5MTU1XzAwMDAwMV9jcm9wcy0zLmpwZw==.webp\" /></div></figure><p>The food giants are investing $2.8 million in a pilot program supporting sustainable practices at farms that supply milk or cream to both companies.</p>"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Dive",
+        "headline": "PepsiCo overhauls US leadership, pauses supply chain transformation",
+        "source_url": "https://www.fooddive.com/news/Pepsico-snacking-beverages-supply-chain-executives/876870/",
+        "published_at": "2026-12-10T15:00:00+00:00",
+        "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/Of8ELo6tNNljTK44nOavd8TV7JPsSgkqBc5xxU9yMbI/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMzgzMjIwNDAwLmpwZ19yZXNpemUuanBn.webp\" /></div></figure><p>The Gatorade and Sun Chips maker is prioritizing “faster growth,” according to an internal letter, as it struggles to turn around sales.</p>"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Dive",
+        "headline": "Alcohol consumption is falling. But there are still bright spots for c-stores.",
+        "source_url": "https://www.fooddive.com/news/alcohol-consumption-is-falling-but-there-are-still-bright-spots-for-c-stor/876601/",
+        "published_at": "2026-12-10T14:38:00+00:00",
+        "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/ej0ETK9Offp5XggrRV4kA89Qj8IrQLR7IlDkee_Jipg/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xOTEwMzg0MTgxLmpwZw==.webp\" /></div></figure><p>Lean into the convenience that c-stores offer and leverage expertise from partners, say experts from Southern Glazer’s and Circana.</p>"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Safety News",
+        "headline": "FDA fails to post link to outbreak Executive Summary",
+        "source_url": "https://www.foodsafetynews.com/2026/12/fda-fails-to-post-link-to-outbreak-executive-summary/",
+        "published_at": "2026-12-10T05:05:00+00:00",
+        "summary": "<p>Despite an announcement that an Executive Summary report about an outbreak of Salmonella and E. coli being available, the FDA has not posted a link to the report.</p><p>The outbreak was first posted by the FDA on Aug. 19. It ultimately sickened 77 people across 16 states and was traced</p>"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Safety News",
+        "headline": "Egypt responds to UK report on E. coli infections",
+        "source_url": "https://www.foodsafetynews.com/2026/12/egypt-responds-to-uk-report-on-e-coli-infections/",
+        "published_at": "2026-12-10T05:03:00+00:00",
+        "summary": "<p>Egyptian officials have urged UK authorities to share complete data about severe E. coli infections reported in people who had been to Egypt.</p><p>The UK Health Security Agency (UKHSA) previously reported 71 cases of Shiga toxin-producing E. coli (STEC) and six of hemolytic uremic syndrome (HUS)</p>"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Safety News",
+        "headline": "Supplement testing finds no Salmonella after outbreak",
+        "source_url": "https://www.foodsafetynews.com/2026/12/supplement-testing-finds-no-salmonella-after-outbreak/",
+        "published_at": "2026-12-10T05:01:00+00:00",
+        "summary": "<p>Testing of products from a category involved in a UK Salmonella outbreak in 2025 has found most brands were free from contamination.</p><p>The outbreak was traced to an eggshell membrane supplement, which is taken to support bone and joint health. The product was contaminated with multiple types of Salmonella, including</p>"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Dive",
+        "headline": "Unilever brings Liquid IV into preworkout powders",
+        "source_url": "https://www.fooddive.com/news/liquid-iv-fitness-preworkout-supplement/876793/",
+        "published_at": "2026-12-09T14:14:00+00:00",
+        "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/nJ5LWrMOGqXHxt6_8mCBQRnH1K-2oS82gwohYSOjvOI/g:nowe:0:270/c:2500:1412/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9TaG90XzRfU0xfVFBfRnVsbFByb2RMaW5lVXBfRnJ1aXRzXzIzNF9NYWluMi5qcGc=.webp\" /></div></figure><p>The hydration brand’s new fitness supplement gives everyday consumers a less “extreme” alternative to what’s dominated the category, an executive said.</p>"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Dive",
+        "headline": "Biscoff maker to invest more than $300M in North Carolina plant expansion",
+        "source_url": "https://www.fooddive.com/news/biscoff-invest-plant-snacking-mondelez/876602/",
+        "published_at": "2026-12-09T14:00:00+00:00",
+        "summary": "<p>Lotus Bakeries said the project will add production capacity for cookies and spreads as the brand prepares for further U.S. growth.</p>"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Safety News",
+        "headline": "EU countries flag wide range of non-compliant food in October",
+        "source_url": "https://www.foodsafetynews.com/2026/12/eu-countries-flag-wide-range-of-non-compliant-food-in-october/",
+        "published_at": "2026-12-09T05:05:00+00:00",
+        "summary": "On 16 occasions, the method of detection was a company’s own inspection and 13 times it was a consumer complaint."
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Safety News",
+        "headline": "FDA extends comment period for GRAS proposed rule",
+        "source_url": "https://www.foodsafetynews.com/2026/12/fda-extends-comment-period-for-gras-proposed-rule/",
+        "published_at": "2026-12-09T05:03:00+00:00",
+        "summary": "The FDA first published the proposed rule in August this year."
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Safety News",
+        "headline": "IFC publishes updated food safety handbook",
+        "source_url": "https://www.foodsafetynews.com/2026/12/ifc-publishes-updated-food-safety-handbook/",
+        "published_at": "2026-12-09T05:01:00+00:00",
+        "summary": "<p>Revised guidance has been released to help food business operators develop, implement and maintain robust food safety management systems.</p><p>The International Finance Corporation (IFC) said the updated food safety handbook is designed to help private companies in emerging markets to identify and address food safety risks. The previous edition was</p>"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "식품안전나라 행정처분",
+        "headline": "- 국내 반입차단 원료·성분으로 지정*된 “Dolomite”이 포함된 해외식품(제품명: 노비시로 업 NOBISHIRO UP 60정 30일분 2개세트 성장기 키 신장/일본직구)을 구매대행할 목적으로 인터넷 사이트(네이버 스토어)등에 판매글을 게시하고 구매대행한 사실이 있음[처분내용: 영…",
+        "source_url": "https://www.foodsafetykorea.go.kr/portal/administMeasureDetail.do?seq=4755648",
+        "published_at": "2026-12-09T00:00:00+00:00",
+        "summary": "- 국내 반입차단 원료·성분으로 지정*된 “Dolomite”이 포함된 해외식품(제품명: 노비시로 업 NOBISHIRO UP 60정 30일분 2개세트 성장기 키 신장/일본직구)을 구매대행할 목적으로 인터넷 사이트(네이버 스토어)등에 판매글을 게시하고 구매대행한 사실이 있음[처분내용: 영업정지 5일] * ｢국내 반입차단 대상 원료 성분 지정 공고｣(식약처 공고 제2023-317호, 2023. 7. 3.) - 해외식품(제품명: 노비시로 업 NOBISHIRO UP 60정 30일분 2개세트 성장기 키 신장/일본직구)을 2026년 5월 16일부터 2026년 8월 3일까지 총 2회 구매대행하면서 수입신고를 하지 않은 사실이 있음(총 3개, 294,600원)[2차 위반, 처분내용: 영업정지 7일], - 국내 반입차단 원료·성분으로 지정*된 “Dolomite”이 포함된 해외식품(제품명: 노비시로 업 NOBISHIRO UP 60정 30일분 2개세트 성장기 키 신장/일본직구)을 구매대행할 목적으로 인터넷 사이트(네이버 스토어)등에 판매글을 게시하고 구매대행한 사실이 있음[처분내용: 영업정지 5일] * ｢국내 반입차단 대상 원료 성분 지정 공고｣(식약처 공고 제2023-317호, 2023. 7. 3.) - 해외식품(제품명: 노비시로 업 NOBISHIRO UP 60정 30일분 2개세트 성장기 키 신장/일본직구)을 2026년 5월 16일부터 2026년 8월 3일까지 총 2회 구매대행하면서 수입신고를 하지 않은 사실이 있음(총 3개, 294,600원)[2차 위반, 처분내용: 영업정지 7일]"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "식품안전나라 행정처분",
+        "headline": "제품명 표시기준 위반[품목제조 변경보고한 내용(강산해풍오디주)이 아닌 부안해풍오디주로 표시]",
+        "source_url": "https://www.foodsafetykorea.go.kr/portal/administMeasureDetail.do?seq=4753492",
+        "published_at": "2026-12-09T00:00:00+00:00",
+        "summary": "제품명 표시기준 위반[품목제조 변경보고한 내용(강산해풍오디주)이 아닌 부안해풍오디주로 표시]"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Dive",
+        "headline": "Celsius taps former Mondelēz exec to oversee Alani Nu",
+        "source_url": "https://www.fooddive.com/news/Celsius-energy-drinks-mondelez-mars-executive/876669/",
+        "published_at": "2026-12-08T17:00:00+00:00",
+        "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/OnBesVwPxoWZE70ENq8M1B9Qt7CRHbXbA_-0DXEqJaQ/g:nowe:20:852/c:2777:1569/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9DZWxzaXVzX0Fubm91bmNlbWVudF8tZm90b3ItMjAyNTA4MjkxNTI4NDQuanBn.webp\" /></div></figure><p>The appointment rounds out the energy drink maker’s new leadership structure aimed at accelerating growth of its three brands.</p>"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Dive",
+        "headline": "Nutrabolt elevates former Hershey exec to CEO",
+        "source_url": "https://www.fooddive.com/news/nutrabolt-ceo-transition-bloom-c4/876662/",
+        "published_at": "2026-12-08T14:30:00+00:00",
+        "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/GaX7-8zOscPQqg8QHzdwNyV1WmcEkDkyHT8YR8MiC2c/g:nowe:0:254/c:2500:1412/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjAyODg3NTk2LmpwZw==.webp\" /></div></figure><p>Andrew Archambault replaces Doss Cunningham, who is moving into an executive chairman role to focus on growth and innovation.</p>"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Dive",
+        "headline": "Heineken restructures US business",
+        "source_url": "https://www.fooddive.com/news/heineken-usa-ceo-lagunitas/876655/",
+        "published_at": "2026-12-08T14:12:00+00:00",
+        "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/qUoFaxvCjzjCaYINapodiEmB27CyKJhgiQ3DVwg8m10/g:nowe:0:0/c:2500:1412/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjYxMTEwMDkxLmpwZw==.webp\" /></div></figure><p>CEO Maggie Timoney is leaving the company as the beer maker plans to combine the business unit with Lagunitas.</p>"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Dive",
+        "headline": "MorningStar Farms shows plant-based meat hasn’t been put out to pasture",
+        "source_url": "https://www.fooddive.com/news/Mars-morningstar-farms-plant-based-meat/831688/",
+        "published_at": "2026-12-08T14:00:00+00:00",
+        "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/kcefDeWhtojNWk2UebQB2apeEiTRWJWNf13hPhL_UmI/g:nowe:472:280/c:2107:1190/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9NU0ZfREJQX1BhY2tFdm8tZm90b3ItMjAyNjA5MjkxNTQwNDMuanBn.webp\" /></div></figure><p>More than 50 years after its founding, the Mars-owned brand is refreshing its packaging and changing some ingredients while touting its longevity.</p>"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Safety News",
+        "headline": "California Dairies turns down three FDA requests for wider milk powder recall",
+        "source_url": "https://www.foodsafetynews.com/2026/12/california-dairies-turns-down-three-fda-requests-for-wider-milk-powder-recall/",
+        "published_at": "2026-12-08T05:06:00+00:00",
+        "summary": "The plant makes ready-to-eat milk powder and buttermilk powder. Some customers use the powder in foods that get no further processing to kill bacteria."
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Safety News",
+        "headline": "UKHSA silent on E. coli outbreak details",
+        "source_url": "https://www.foodsafetynews.com/2026/12/ukhsa-silent-on-e-coli-outbreak-details/",
+        "published_at": "2026-12-08T05:05:00+00:00",
+        "summary": "<p>Health officials have refused to release details about an E. coli outbreak in the United Kingdom that occurred this summer.</p><p>Between June and October 2026, the UK Health Security Agency (UKHSA) recorded a national outbreak of Shiga-toxin producing E. coli (STEC) O157.</p><p>UKHSA, the Food Standards Agency (FSA), local</p>"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Safety News",
+        "headline": "More patients identified in outbreak from oysters distributed to 16 states",
+        "source_url": "https://www.foodsafetynews.com/2026/12/more-patients-identified-in-outbreak-traced-to-oysters/",
+        "published_at": "2026-12-08T05:03:00+00:00",
+        "summary": "<p>More patients have been confirmed in a Salmonella outbreak traced to oysters from the Little Wicomico River or Little Wicomico River, Lower. Little Wicomico Oyster Company in Virginia.</p><p>The implicated oysters were distributed to 16 states and may have been distributed to other states. They have been recalled. As of</p>"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Safety News",
+        "headline": "Lithuania and Denmark report different outbreaks",
+        "source_url": "https://www.foodsafetynews.com/2026/12/lithuania-and-denmark-report-different-outbreaks/",
+        "published_at": "2026-12-08T05:02:00+00:00",
+        "summary": "Salmonella Litchfield in Lithuania and Salmonella Typhimurium in Denmark"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Safety News",
+        "headline": "Food technologists want finer point on proposed definition of ultra-processed foods",
+        "source_url": "https://www.foodsafetynews.com/2026/12/food-technologists-want-finer-point-on-proposed-definition-of-ultra-processed-foods/",
+        "published_at": "2026-12-08T05:01:00+00:00",
+        "summary": "Title: Food technologists want finer point on proposed definition of ultra-processed foods\n\nURL Source: https://www.foodsafetynews.com/2026/12/food-technologists-want-finer-point-on-proposed-definition-of-ultra-processed-foods/\n\nPublished Time: 2026-12-08T05:01:00.000Z\n\nMarkdown Content:\n## Subscribe to Food Safety News\n\nGet the free version of our newsletter. No spam ever, unsubscribe anytime.\n\n_IFT is a forum for food professionals and students to collaborate, learn, and contribute all with the goal of inspiring and transforming collective knowledge into innovative solutions for the benefit of all people around the world._\n\nThe [Institute of Food Technologists (IFT)](https://www.ift.org/?ref=foodsafetynews.com) shares the goal of the U.S. Department of Agriculture and the Department of Health and Human Services to improve the health of Americans and reduce diet-related noncommunicable diseases, and advocates pursuing that goal in a manner grounded in rigorous science. Consistent with our comments on the Dietary Guidelines for Americans and on ultra-processed foods, IFT has called for transparent processes, meaningful collaboration with the scientific community, and clear definitions that can be applied consistently across federal programs.\n\nA consistent federal research definition of ultra-processed foods is an important step toward strengthening the research needed to better understand the complex relationships among foods, dietary patterns, and health. IFT appreciates the effort by HHS to bring greater consistency to a topic that has generated significant public interest and welcomes the public comment period on the draft research definition released on December 2, 2026.A common research definition of ultra-processed foods can help improve research comparability, enhance communication, and support more informed public health conversations.\n\nIFT supports improving diet quality and reducing consumption of foods high in nutrients of public health concern, including"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Safety News",
+        "headline": "USDA investigating botulism outbreak; fails to reveal any information",
+        "source_url": "https://www.foodsafetynews.com/2026/12/usda-investigating-botulism-outbreak-fails-to-reveal-any-information/",
+        "published_at": "2026-12-08T04:22:10+00:00",
+        "summary": "<p>The USDA is investigating an outbreak of botulism poisonings but is not releasing any information.</p><p>As of Dec. 7, the USDA’s outbreak investigation table had the new entry. The entry listed the product as unknown. The agency’s outbreak table does not include any other information, except</p>"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Safety News",
+        "headline": "Canned vegetables, some sold at Walmart, recalled because of undeclared wheat",
+        "source_url": "https://www.foodsafetynews.com/2026/12/canned-vegetables-some-sold-at-walmart-recalled-because-of-undeclared-wheat/",
+        "published_at": "2026-12-08T02:34:43+00:00",
+        "summary": "<p>Blue Chip Group of Salt Lake City, UT, is recalling Augason Farms Vegetable Medley because it may contain undeclared wheat allergen. People who have an allergy or sensitivity to wheat run the risk of serious or life-threatening allergic reaction if they consume these products.</p><p>Augason Farms Vegetable Medley was</p>"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Safety News",
+        "headline": "Butterschotch cookie mix recalled because of undeclared peanuts",
+        "source_url": "https://www.foodsafetynews.com/2026/12/butterschotch-cookie-mix-recalled-because-of-undeclared-peanuts/",
+        "published_at": "2026-12-08T02:25:12+00:00",
+        "summary": "<p>Sunflower Food Company of Lenexa, KS, is recalling 96 units of Rabbit Creek brand Butterscotch Cookie Mix because it may contain undeclared peanuts. Individuals with an allergy or severe sensitivity to peanuts are at risk of experiencing serious or life-threatening allergic reactions if they consume this product.</p><p>The product</p>"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Safety News",
+        "headline": "Post recalling 22 varieties of cereal, including Walmart brand, because of choking, dental injury complaints",
+        "source_url": "https://www.foodsafetynews.com/2026/12/post-recalling-22-varieties-of-cereal-including-walmart-brand-because-of-choking-dental-injury-complaints/",
+        "published_at": "2026-12-08T01:59:28+00:00",
+        "summary": "<p>Post Consumer Brands (Post) of Lakeville, MN, is recalling 22 cereal products targeted for children because of consumer complaints about choking and dental injuries.</p><p>Some of the cereals are sold under Walmart’s Great Value brand and some are Malt-O-Meal brand. Other brands such as Wegmans</p>"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "식품안전나라 행정처분",
+        "headline": "2025. 10. 24.부터 2026. 6. 24.까지 중국산 수입식품을 총 51회에 걸쳐 수입신고하면서 해외제조업소 소재지를 사실과 다르게 수입신고한 사실이 있음.",
+        "source_url": "https://www.foodsafetykorea.go.kr/portal/administMeasureDetail.do?seq=4753958",
+        "published_at": "2026-12-08T00:00:00+00:00",
+        "summary": "2025. 10. 24.부터 2026. 6. 24.까지 중국산 수입식품을 총 51회에 걸쳐 수입신고하면서 해외제조업소 소재지를 사실과 다르게 수입신고한 사실이 있음."
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Dive",
+        "headline": "Cheerios goes from box to bottle with cereal protein shakes",
+        "source_url": "https://www.fooddive.com/news/General-mills-protein-cheerios-shake-wheaties/876442/",
+        "published_at": "2026-12-07T16:00:00+00:00",
+        "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/Dc7VnRO7RAGcSU2sNYCKCp8JPfcpQx0B9wpr9fUDano/g:nowe:0:0/c:1911:1079/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9DaGVlcmlvc19Qcm90ZWluX0Fzc2V0XzIuanBn.webp\" /></div></figure><p>General Mills is expanding formats for the popular brand as its protein cereal lineup generates nearly $200 million in retail sales.</p>"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Dive",
+        "headline": "Hershey takes minority stake in unrelated ice cream maker Hershey Creamery",
+        "source_url": "https://www.fooddive.com/news/Hershey-ice-cream-minority-stake-private-equity/876536/",
+        "published_at": "2026-12-07T16:00:00+00:00",
+        "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/9tRm1Y5ChAIrbDAt9CSgJwqrP18ORPy3F2piPIElLpw/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy00NTIyMzUwMTRfOHFBM1FpdC5qcGc=.webp\" /></div></figure><p>The snacking giant is making the investment as the smaller frozen treats manufacturer is set to be acquired by a PE firm.</p>"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Dive",
+        "headline": "Danone back to ‘normalcy’ in US after service headwinds disrupt yogurt business",
+        "source_url": "https://www.fooddive.com/news/Danone-snacking-dairy-GLP1-yogurt-protein/876310/",
+        "published_at": "2026-12-07T15:00:00+00:00",
+        "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/0-f8XfmKFNhVPf7Bykr8yFVNRNGxp2-Awe6qNZXLPoU/g:nowe:503:170/c:2596:1467/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9JTUdfNjE2OC1mb3Rvci0yMDI2MTIwNzEwMjgzMF8xLmpwZw==.webp\" /></div></figure><p>The Oikos maker is positioned to thrive as demand for protein-rich and nutrient-dense products accelerates, said U.S. president Francois Lacombe.</p>"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Dive",
+        "headline": "[Podcast] Cold Chain 2026 – Evolving Under Pressure Episode 3",
+        "source_url": "https://www.fooddive.com/spons/podcast-cold-chain-2026-evolving-under-pressure-episode-3/876311/",
+        "published_at": "2026-12-07T13:00:00+00:00",
+        "summary": "<p>This podcast series examines the forces reshaping cold chain operations, from trade volatility and tariffs to AI adoption and supply chain resilience.</p>"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Dive",
+        "headline": "R&D’s next challenge: Innovate more in a market that won’t sit still",
+        "source_url": "https://www.fooddive.com/spons/rds-next-challenge-innovate-more-in-a-market-that-wont-sit-still/876099/",
+        "published_at": "2026-12-07T10:00:00+00:00",
+        "summary": "<p>Trade shifts are reshaping the landscape, pushing R&D to make innovation investments work harder and deliver more.</p>"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Safety News",
+        "headline": "Publisher’s Platform: Project 2027 is now a shorter draft; 36 things to do for safer food in 2027",
+        "source_url": "https://www.foodsafetynews.com/2026/12/publishers-platform-project-2027-is-now-a-shorter-draft-36-things-to-do-for-safer-food-in-2027/",
+        "published_at": "2026-12-07T05:07:00+00:00",
+        "summary": "Each item gets two paragraphs: the problem and the fix."
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Safety News",
+        "headline": "Research shows social media promotes inaccurate information about raw milk",
+        "source_url": "https://www.foodsafetynews.com/2026/12/research-shows-social-media-promotes-inaccurate-information-about-raw-milk/",
+        "published_at": "2026-12-07T05:06:00+00:00",
+        "summary": "<p>Researchers have found that four out of five raw milk videos on TikTok and Instagram have erroneous information that could endanger people’s health.</p><p>The study out of Iowa State University reviewed 275 videos. The findings  by Filip Viskupič and colleagues are published in <a href=\"https://journals.plos.org/digitalhealth/article?id=10.1371/journal.pdig.0001831&ref=foodsafetynews.com\"><u>PLOS Digital Health</u></a></p>"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Safety News",
+        "headline": "FDA cites two New York seafood companies for HACCP, sanitation violations",
+        "source_url": "https://www.foodsafetynews.com/2026/12/fda-cites-two-new-york-seafood-companies-for-haccp-sanitation-violations/",
+        "published_at": "2026-12-07T05:03:00+00:00",
+        "summary": "<p><em>As part of its enforcement activities, the Food and Drug Administration sends warning letters to entities under its jurisdiction. Some letters are not posted for public view until weeks or months after they are sent. Business owners have 15 days to respond to FDA warning letters. Warning letters often are</em></p>"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Safety News",
+        "headline": "Australian survey monitors changes in food safety concerns",
+        "source_url": "https://www.foodsafetynews.com/2026/12/australian-survey-monitors-changes-in-food-safety-concerns/",
+        "published_at": "2026-12-07T05:02:00+00:00",
+        "summary": "<p>Food poisoning remained the main worry for consumers in an Australian survey but concern has fallen slightly from the year before.</p><p>Findings come from Food Standards Australia New Zealand’s (FSANZ) Consumer Insights Tracker. The 2026 survey in July and August involved 2,344 people with 1,471 in</p>"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Safety News",
+        "headline": "Czech Republic increases Salmonella checks on imports",
+        "source_url": "https://www.foodsafetynews.com/2026/12/czech-republic-increases-salmonella-checks-on-imports/",
+        "published_at": "2026-12-07T05:01:00+00:00",
+        "summary": "<p>Inspections of imported poultry meat and eggs are being stepped up in the Czech Republic because of repeated Salmonella findings.</p><p>The State Veterinary Administration (SVS) and Czech Agriculture and Food Inspection Authority (SZPI) were instructed to enhance checks by the Minister of Agriculture Martin Šebestyán.</p><p>Inspectors are</p>"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Safety News",
+        "headline": "Sunday Edition: Glyphosate",
+        "source_url": "https://www.foodsafetynews.com/2026/12/sunday-edition-glyphosate/",
+        "published_at": "2026-12-06T13:00:00+00:00",
+        "summary": "With the U.S. Department of Health and Human Services, the EPA has promised to complete its next glyphosate human health risk assessment by early 2027. Some doubt it will meet that deadline."
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Safety News",
+        "headline": "Cheese recalled in Canada because of positive test for Listeria",
+        "source_url": "https://www.foodsafetynews.com/2026/12/cheese-recalled-in-canada-because-of-positive-test-for-listeria/",
+        "published_at": "2026-12-06T03:41:07+00:00",
+        "summary": "<p>Fleurs d'ail - Unripened Firm Cheese - Garlic flower seasoning is being recalled in Canada because government testing found Listeria monocytogenes in the product.</p><p>The Canadian Food Inspection Agency is warning consumers and retailers not to eat or sell the recalled cheese.</p><p>The recalled cheese was distributed in Ontario and</p>"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Safety News",
+        "headline": "Cakes recalled because of Listeria contamination",
+        "source_url": "https://www.foodsafetynews.com/2026/12/cakes-recalled-because-of-listeria-contamination/",
+        "published_at": "2026-12-05T05:15:48+00:00",
+        "summary": "<p>Novacab S.A.P.I. de C.V. of Nogales, Sonora, Mexico, is recalling multiple cake products because they have the potential to be contaminated with Listeria monocytogenes.</p><p>The affected products were distributed through Suspiros Cake retail locations in Arizona and California and were sold to consumers from refrigerated display</p>"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Safety News",
+        "headline": "Consumer complaints of undeclared allergens lead to USDA warning for chicken sausages",
+        "source_url": "https://www.foodsafetynews.com/2026/12/consumer-complaints-of-undeclared-allergens-lead-to-usda-warning-for-chicken-sausages/",
+        "published_at": "2026-12-05T03:44:04+00:00",
+        "summary": "<p>The USDA’s Food Safety and Inspection Service (FSIS) is issuing a public health alert for ready-to-eat (RTE) sweet Italian chicken sausage product due to misbranding and undeclared allergens. </p><p>The product labeled as sweet Italian chicken sausage may actually contain roasted garlic and asiago chicken sausage,</p>"
+      }
+    },
+    {
+      "event_model_payload": {
+        "source_name": "Food Safety News",
+        "headline": "Publisher’s Platform: Organic, natural, non-GMO, free range and now “not ultra-processed.” None of those words means safe from E. coli, Salmonella or Listeria.",
+        "source_url": "https://www.foodsafetynews.com/2026/12/publishers-platform-organic-natural-non-gmo-free-range-and-now-not-ultra-processed-none-of-those-words-means-safe-from-e-coli-salmonella-or-listeria/",
+        "published_at": "2026-12-05T01:53:29+00:00",
+        "summary": "Every food policy should have to answer two questions together: will this food hurt you tonight, and will it hurt you in thirty years? Neither camp gets to answer only one."
+      }
+    }
+  ],
+  "ontology": {
+    "repo": "FoodRadar",
+    "category": "food",
+    "ontology_version": "0.1.0",
+    "event_model_ids": [
+      "food.complaint_signal",
+      "food.editorial_coverage",
+      "food.enforcement_action",
+      "food.official_notice",
+      "food.recall_status_change"
+    ],
+    "event_model_mappings": {
+      "recall_status_change": "food.recall_status_change",
+      "enforcement_action": "food.enforcement_action",
+      "complaint_signal": "food.complaint_signal",
+      "official_notice": "food.official_notice",
+      "editorial_coverage": "food.editorial_coverage"
+    },
+    "entity_type_hints": [
+      "food.food_type",
+      "food.brand",
+      "food.product",
+      "food.manufacturer",
+      "food.safety_issue",
+      "food.regulation"
+    ],
+    "source_role_ids": [
+      "community_signal",
+      "context_only",
+      "official_context",
+      "primary_evidence"
+    ],
+    "source_role_mappings": {
+      "식품안전나라 회수판매중지": "primary_evidence",
+      "식품안전나라 행정처분": "primary_evidence",
+      "식약처 보도자료": "official_context",
+      "식품안전 국내뉴스": "context_only",
+      "식품안전 해외뉴스": "context_only",
+      "Food Safety News": "context_only",
+      "Food Dive": "context_only",
+      "r/foodsafety": "community_signal",
+      "r/Cooking": "community_signal",
+      "r/nutrition": "community_signal",
+      "r/KoreanFood": "community_signal",
+      "r/ProductRecalls": "community_signal"
+    },
+    "evidence_policy_ids": [
+      "food.official_source_required_for_recall",
+      "food.community_signal_auxiliary_only",
+      "food.traceable_url_required"
+    ]
+  },
+  "quality_summary": {
+    "total_sources": 12,
+    "tracked_sources": 3,
+    "fresh_sources": 1,
+    "quiet_window_sources": 0,
+    "stale_sources": 0,
+    "missing_sources": 2,
+    "unknown_event_date_sources": 0,
+    "not_tracked_sources": 8,
+    "catalog_only_sources": 0,
+    "skipped_disabled_sources": 1,
+    "collection_error_count": 8,
+    "alias_candidate_count": 5,
+    "text_length_outlier_count": 0,
+    "title_length_outlier_count": 0,
+    "summary_length_outlier_count": 0,
+    "mapped_alias_candidate_count": 2,
+    "unmapped_alias_candidate_count": 3,
+    "product_alias_candidate_count": 0,
+    "brand_alias_candidate_count": 4,
+    "manufacturer_alias_candidate_count": 1,
+    "match_coverage_article_count": 51,
+    "match_coverage_matched_count": 47,
+    "match_coverage_unmatched_count": 4,
+    "match_coverage_rate": 92.2,
+    "match_coverage_review_item_count": 4,
+    "fresh_food_events": 2,
+    "stale_food_events": 3,
+    "undated_food_events": 0,
+    "unique_food_event_key_count": 5,
+    "recall_events_with_notice_date_count": 0,
+    "recall_events_with_status_count": 0,
+    "event_alias_trace_count": 0,
+    "complaint_auxiliary_only_events": 0,
+    "official_evidence_events": 5,
+    "recall_status_change_events": 0,
+    "enforcement_action_events": 5,
+    "complaint_signal_events": 0
+  },
+  "warnings": [
+    "collection errors detected: 8",
+    "freshness gaps detected: stale=0, missing=2"
+  ],
+  "quality_flagged_sources": [
+    {
+      "source": "식품안전나라 회수판매중지",
+      "source_type": "rss",
+      "enabled": true,
+      "tracked": true,
+      "event_model": "recall_status_change",
+      "freshness_sla_days": 3,
+      "quiet_window_days": 5,
+      "status": "missing",
+      "article_count": 0,
+      "latest_event_at": null,
+      "latest_collected_at": null,
+      "age_days": null,
+      "latest_title": "",
+      "latest_url": "",
+      "latest_food_event_key": "",
+      "latest_notice_date": "",
+      "latest_recall_status": "",
+      "latest_release_date": "",
+      "latest_sanction_start_date": "",
+      "latest_sanction_end_date": "",
+      "latest_sanction_type": "",
+      "latest_product_name_raw": "",
+      "latest_manufacturer_name_raw": "",
+      "latest_alias_traces": [],
+      "verification_role": "",
+      "merge_policy": "",
+      "skip_reason": "",
+      "reenable_gate": "",
+      "errors": [
+        "식품안전나라 회수판매중지: Source disabled (crawl health threshold reached)"
+      ]
+    },
+    {
+      "source": "r/foodsafety",
+      "source_type": "reddit",
+      "enabled": true,
+      "tracked": true,
+      "event_model": "complaint_signal",
+      "freshness_sla_days": 3,
+      "quiet_window_days": null,
+      "status": "missing",
+      "article_count": 0,
+      "latest_event_at": null,
+      "latest_collected_at": null,
+      "age_days": null,
+      "latest_title": "",
+      "latest_url": "",
+      "latest_food_event_key": "",
+      "latest_notice_date": "",
+      "latest_recall_status": "",
+      "latest_release_date": "",
+      "latest_sanction_start_date": "",
+      "latest_sanction_end_date": "",
+      "latest_sanction_type": "",
+      "latest_product_name_raw": "",
+      "latest_manufacturer_name_raw": "",
+      "latest_alias_traces": [],
+      "verification_role": "auxiliary_complaint_signal",
+      "merge_policy": "do_not_merge_with_official_notice",
+      "skip_reason": "",
+      "reenable_gate": "",
+      "errors": [
+        "r/foodsafety: Source disabled (crawl health threshold reached)"
+      ]
+    }
+  ],
+  "quality_alias_candidates": [
+    {
+      "alias_type": "brand",
+      "canonical": "",
+      "normalized": "danone",
+      "variants": [
+        "danone"
+      ],
+      "count": 2,
+      "example_urls": [
+        "https://www.fooddive.com/news/Danone-snacking-dairy-GLP1-yogurt-protein/876310",
+        "https://www.fooddive.com/news/danone-mars-regenerative-agriculture-partnership/876952"
+      ]
+    },
+    {
+      "alias_type": "brand",
+      "canonical": "",
+      "normalized": "hershey",
+      "variants": [
+        "hershey"
+      ],
+      "count": 3,
+      "example_urls": [
+        "https://www.fooddive.com/news/Hershey-ice-cream-minority-stake-private-equity/876536",
+        "https://www.fooddive.com/news/food-bev-restructuring-hershey-general-mills/877068",
+        "https://www.fooddive.com/news/nutrabolt-ceo-transition-bloom-c4/876662"
+      ]
+    },
+    {
+      "alias_type": "brand",
+      "canonical": "",
+      "normalized": "mars",
+      "variants": [
+        "mars"
+      ],
+      "count": 3,
+      "example_urls": [
+        "https://www.fooddive.com/news/Mars-morningstar-farms-plant-based-meat/831688",
+        "https://www.fooddive.com/news/danone-mars-regenerative-agriculture-partnership/876952",
+        "https://www.fooddive.com/news/mars-inks-california-solar-deal-to-cut-supply-chain-emissions/876483"
+      ]
+    },
+    {
+      "alias_type": "brand",
+      "canonical": "PepsiCo",
+      "normalized": "pepsico",
+      "variants": [
+        "pepsico"
+      ],
+      "count": 2,
+      "example_urls": [
+        "https://www.fooddive.com/news/Pepsico-snacking-beverages-supply-chain-executives/876870",
+        "https://www.fooddive.com/news/doritos-protein-sweet-spicy-chili-sour-patch-kids-crunch-kings-hawaiian-gingerbread/877070"
+      ]
+    },
+    {
+      "alias_type": "manufacturer",
+      "canonical": "대상",
+      "normalized": "대상",
+      "variants": [
+        "대상"
+      ],
+      "count": 1,
+      "example_urls": [
+        "https://www.foodsafetykorea.go.kr/portal/administMeasureDetail.do?seq=4755648"
+      ]
+    }
+  ],
+  "quality_match_coverage_review_items": [
+    {
+      "reason": "market_or_editorial_unclassified",
+      "priority": "medium",
+      "source": "Food Dive",
+      "source_type": "rss",
+      "trust_tier": "T3_professional",
+      "event_model": "editorial_coverage",
+      "title": "Alcohol consumption is falling. But there are still bright spots for c-stores.",
+      "url": "https://www.fooddive.com/news/alcohol-consumption-is-falling-but-there-are-still-bright-spots-for-c-stor/876601",
+      "published_at": "2026-12-10T14:38:00+00:00",
+      "collected_at": "2026-12-11T18:53:22.410708+00:00",
+      "summary_excerpt": "Lean into the convenience that c-stores offer and leverage expertise from partners, say experts from Southern Glazer’s and Circana.",
+      "recommended_action": "review Product/FoodType/Brand keyword coverage"
+    },
+    {
+      "reason": "market_or_editorial_unclassified",
+      "priority": "medium",
+      "source": "Food Dive",
+      "source_type": "rss",
+      "trust_tier": "T3_professional",
+      "event_model": "editorial_coverage",
+      "title": "Heineken restructures US business",
+      "url": "https://www.fooddive.com/news/heineken-usa-ceo-lagunitas/876655",
+      "published_at": "2026-12-08T14:12:00+00:00",
+      "collected_at": "2026-12-10T17:30:20.015281+00:00",
+      "summary_excerpt": "CEO Maggie Timoney is leaving the company as the beer maker plans to combine the business unit with Lagunitas.",
+      "recommended_action": "review Product/FoodType/Brand keyword coverage"
+    },
+    {
+      "reason": "market_or_editorial_unclassified",
+      "priority": "medium",
+      "source": "Food Dive",
+      "source_type": "rss",
+      "trust_tier": "T3_professional",
+      "event_model": "editorial_coverage",
+      "title": "R&D’s next challenge: Innovate more in a market that won’t sit still",
+      "url": "https://www.fooddive.com/spons/rds-next-challenge-innovate-more-in-a-market-that-wont-sit-still/876099",
+      "published_at": "2026-12-07T10:00:00+00:00",
+      "collected_at": "2026-12-08T13:49:54.728035+00:00",
+      "summary_excerpt": "Trade shifts are reshaping the landscape, pushing R&D to make innovation investments work harder and deliver more.",
+      "recommended_action": "review Product/FoodType/Brand keyword coverage"
+    },
+    {
+      "reason": "market_or_editorial_unclassified",
+      "priority": "medium",
+      "source": "Food Safety News",
+      "source_type": "rss",
+      "trust_tier": "T3_professional",
+      "event_model": "editorial_coverage",
+      "title": "Sunday Edition: Glyphosate",
+      "url": "https://www.foodsafetynews.com/2026/12/sunday-edition-glyphosate",
+      "published_at": "2026-12-06T13:00:00+00:00",
+      "collected_at": "2026-12-08T13:49:54.728035+00:00",
+      "summary_excerpt": "With the U.S. Department of Health and Human Services, the EPA has promised to complete its next glyphosate human health risk assessment by early 2027. Some doubt it will meet that deadline.",
+      "recommended_action": "review Product/FoodType/Brand keyword coverage"
+    }
+  ]
+}
